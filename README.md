@@ -1,5 +1,7 @@
 # Vibe Android Turbo 0.6.0 – unabhängige Portierung
 
+Aktueller Release: https://github.com/iljadoert/vibe-android-turbo/releases
+
 Eine eigenständige Android-App für lokale Audio- und Videotranskription, angeregt durch [Vibe](https://github.com/thewh1teagle/vibe). Der vollständige Build-Quellstand einschließlich der vendorten whisper.cpp-Quellen liegt im Repository als [Quellcode-Archiv](VibeAndroid-source.zip); Archiv entpacken und im Projektordner `VibeAndroid/` bauen. Dies ist kein offizielles Android-Release des Vibe-Projekts. Die Desktop-Anwendung lässt sich wegen ihrer plattformspezifischen Komponenten nicht unverändert für Android bauen. Diese Umsetzung verwendet eine native Android-Oberfläche und whisper.cpp für die Erkennung auf dem Gerät.
 
 ## Neu in Version 0.6.0: Ergebnisse löschen und Versionsanzeige
